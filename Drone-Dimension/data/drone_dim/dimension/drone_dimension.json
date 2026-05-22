@@ -1,17 +1,18 @@
 {
-    "type": "drone_dim:drone_dimension",
-    "generator": {
-        "type": "minecraft:flat",
-        "settings": {
-            "features": false,
-            "biome": "minecraft:plains",
-            "layers": [
-                {
-                    "block": "minecraft:air",
-                    "height": 64
-                }
-            ],
-            "structure_overrides": []
+  "type": "drone_dim:drone_dimension",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "minecraft:the_void",
+      "features": false,
+      "lakes": false,
+      "layers": [
+        {
+          "block": "minecraft:air",
+          "height": 1
         }
+      ],
+      "structure_overrides": []
     }
+  }
 }
